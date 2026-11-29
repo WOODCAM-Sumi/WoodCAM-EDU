@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="https://github.com/WOODCAM-Sumi/WoodCAM/raw/main/WoodCAM_%20Od%20CADu%20ke%20d%C5%99evu.png" alt="WoodCAM – Od CADu ke dřevu" width="800">
+
+<a href="https://belisko.cz/"><img src="https://github.com/WOODCAM-Sumi/WoodCAM/raw/main/assets/belisko-logo.png" alt="Bělisko – SOŠ Nové Město na Moravě" width="240"></a>
+
+</div>
+
 # WoodCAM EDU 1.0
 
 **Od CADu ke dřevu – od teorie k praxi.**
