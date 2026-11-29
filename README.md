@@ -2,7 +2,7 @@
 
 <img src="assets/woodcam-edu-logo.png" alt="WoodCAM EDU – interaktivní výuka CNC obrábění" width="800">
 
-<a href="https://belisko.cz/"><img src="assets/belisko-logo.png" alt="Bělisko – SOŠ Nové Město na Moravě" width="240"></a>
+<a href="https://belisko.cz/"><img src="https://www.belisko.cz/wp-content/uploads/2026/08/logo-main-1.png" alt="Bělisko – SOŠ Nové Město na Moravě" width="240"></a>
 
 </div>
 
